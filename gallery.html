@@ -175,6 +175,48 @@
     position:relative; z-index:1;
   }
 
+  /* ---------- report link box ---------- */
+  .report-link{
+    display:flex; align-items:center; gap:20px;
+    background:linear-gradient(180deg, var(--panel), var(--panel-2));
+    border:1px solid rgba(77,127,212,0.3);
+    padding:24px 28px;
+    margin-bottom:40px;
+    transition:border-color .25s, transform .25s;
+  }
+  .report-link:hover, .report-link:focus-visible{
+    border-color:var(--zeon-red);
+    transform:translateY(-3px);
+  }
+  .report-link .callsign{
+    font-family:'JetBrains Mono', monospace;
+    font-size:.68rem;
+    color:var(--zeon-red);
+    letter-spacing:.2em;
+  }
+  .report-link h2{
+    margin-top:6px;
+    font-size:1.2rem;
+    color:var(--armor-white);
+  }
+  .report-link p.desc{
+    margin-top:6px;
+    font-size:.86rem;
+    color:var(--armor-white-dim);
+  }
+  .report-link .text{ flex:1; min-width:0; }
+  .report-link .go{
+    font-family:'JetBrains Mono', monospace;
+    font-size:.75rem;
+    color:var(--fed-blue-light);
+    white-space:nowrap;
+    transition:color .2s;
+  }
+  .report-link:hover .go, .report-link:focus-visible .go{ color:var(--zeon-red); }
+  @media (max-width:520px){
+    .report-link{ flex-direction:column; align-items:flex-start; gap:12px; padding:20px; }
+  }
+
   /* ---------- gallery grid ---------- */
   .grid{
     display:grid;
@@ -412,6 +454,15 @@
 </div>
 
 <section class="section">
+  <a class="report-link frame" href="report1.html">
+    <span class="cnr tl"></span><span class="cnr tr"></span><span class="cnr bl"></span><span class="cnr br"></span>
+    <div class="text">
+      <p class="callsign">REPORT 01</p>
+      <h2>ガンダムに関するイベント</h2>
+      <p class="desc">展覧会やイベントなど、ガンダムにまつわる催しをまとめたページです。</p>
+    </div>
+    <span class="go">→ 読む</span>
+  </a>
   <div class="grid" id="gallery-grid"></div>
 </section>
 
