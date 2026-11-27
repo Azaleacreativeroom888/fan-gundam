@@ -181,8 +181,11 @@
     background:linear-gradient(180deg, var(--panel), var(--panel-2));
     border:1px solid rgba(77,127,212,0.3);
     padding:24px 28px;
-    margin-bottom:40px;
     transition:border-color .25s, transform .25s;
+  }
+  .report-links{
+    display:flex; flex-direction:column; gap:16px;
+    margin-bottom:40px;
   }
   .report-link:hover, .report-link:focus-visible{
     border-color:var(--zeon-red);
@@ -454,15 +457,26 @@
 </div>
 
 <section class="section">
-  <a class="report-link frame" href="report1.html">
-    <span class="cnr tl"></span><span class="cnr tr"></span><span class="cnr bl"></span><span class="cnr br"></span>
-    <div class="text">
-      <p class="callsign">REPORT 01</p>
-      <h2>ガンダムに関するイベント</h2>
-      <p class="desc">展覧会やイベントなど、ガンダムにまつわる催しをまとめたページです。</p>
-    </div>
-    <span class="go">→ 読む</span>
-  </a>
+  <div class="report-links">
+    <a class="report-link frame" href="report1.html">
+      <span class="cnr tl"></span><span class="cnr tr"></span><span class="cnr bl"></span><span class="cnr br"></span>
+      <div class="text">
+        <p class="callsign">REPORT 01</p>
+        <h2>ガンダムアニメの感想</h2>
+        <p class="desc">アニメ『機動戦士ガンダム』を観て感じたことをまとめたページです。</p>
+      </div>
+      <span class="go">→ 読む</span>
+    </a>
+    <a class="report-link frame" href="report2.html">
+      <span class="cnr tl"></span><span class="cnr tr"></span><span class="cnr bl"></span><span class="cnr br"></span>
+      <div class="text">
+        <p class="callsign">REPORT 02</p>
+        <h2>ガンダムに関するイベント</h2>
+        <p class="desc">イベントの名前・開催期間・場所・感想を記録したページです。</p>
+      </div>
+      <span class="go">→ 読む</span>
+    </a>
+  </div>
   <div class="grid" id="gallery-grid"></div>
 </section>
 
